@@ -1,6 +1,6 @@
 ---
 name: hallmark
-description: Design floor for this site's UI, so pages look made, not generated. Use when designing a new page or component, or when the user names Hallmark (`/hallmark audit <target>`, `/hallmark polish <target>`, `/hallmark redesign <target>`). /build and /review apply its Floor to any change in src/ views, components or styles. Never restyle an existing design under this skill unless the user names Hallmark.
+description: Design floor for this site's UI, so pages look made, not generated. Use when designing a new page or component, or when the user names Hallmark (`/hallmark audit <target>`, `/hallmark polish <target>`, `/hallmark redesign <target>`). /sdd-build and /sdd-review apply its Floor to any change in src/ views, components or styles. Never restyle an existing design under this skill unless the user names Hallmark.
 argument-hint: "<what to design> | audit <target> | polish <target> | redesign <target>"
 type: skill
 ---

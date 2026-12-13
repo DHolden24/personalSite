@@ -61,6 +61,6 @@ npm run test:watch
 
 ## Claude Code skills
 
-`.claude/skills/` holds the feature workflow (`/refine` → `/plan` → `/build` → `/review` → `/address` or `/triage` → `/learn`), `/persona-assessment`, and the `/ponytail` family. They're adapted from the hemaNote repo, and `CLAUDE.md` has the repo rules they rely on.
+The feature workflow uses the shared `sdd-*` skills (`/sdd-plan` → `/sdd-build` → `/sdd-review` → `/sdd-address` or `/sdd-triage` → `/sdd-learn`, plus `/sdd-persona-assessment`), configured in `.claude/sdd.md`. Issues and PRs live on the home server's Forgejo. `.claude/skills/` holds the `/ponytail` family and `/hallmark`, and `CLAUDE.md` has the repo rules the skills rely on.
 
-`/hallmark` is a design floor adapted from [Hallmark](https://github.com/Nutlope/hallmark) (MIT): the rules a page must meet so it doesn't look generated, plus upstream's `sloplint` checker. `/build` and `/review` apply it to UI changes; `/hallmark audit <target>`, `polish` and `redesign` run it directly. Its browser checks need `puppeteer-core` and Chrome installed globally; without them only the static checks run.
+`/hallmark` is a design floor adapted from [Hallmark](https://github.com/Nutlope/hallmark) (MIT): the rules a page must meet so it doesn't look generated, plus upstream's `sloplint` checker. `/sdd-build` and `/sdd-review` apply it to UI changes; `/hallmark audit <target>`, `polish` and `redesign` run it directly. Its browser checks need `puppeteer-core` and Chrome installed globally; without them only the static checks run.
