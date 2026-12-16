@@ -52,7 +52,7 @@ npm test && npm run build
 - Nothing extra.
 
 ### DevOps: check
-- `.forgejo/workflows/ci.yml` and `.github/workflows/ci.yml` still run and weaken nothing, and a change to one is made to both; `deploy.yml` (GitHub Pages) still builds.
+- `.forgejo/workflows/ci.yml` still runs and weakens nothing; `deploy.yml` (GitHub Pages) still builds.
 - `vite.config.js`: base path and the `staticRoutes` plugin still produce a page per route.
 - New dependencies in `package.json`: needed, licence acceptable, lockfile updated, bundle-size cost noted.
 - No secrets or credentials.

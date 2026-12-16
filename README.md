@@ -57,7 +57,7 @@ npm test          # run once (Vitest + Vue Test Utils, files in tests/)
 npm run test:watch
 ```
 
-`tests/mountAt.js` mounts the whole app at a URL, which is the easiest way to test a page. CI (`.github/workflows/ci.yml`) runs the tests and the build on every PR and push to `main`, and so does its copy `.forgejo/workflows/ci.yml` on the home server's Forgejo Actions. Change both together.
+`tests/mountAt.js` mounts the whole app at a URL, which is the easiest way to test a page. CI (`.forgejo/workflows/ci.yml`, on the home server's Forgejo Actions) runs the tests and the build on every PR and push to `main`.
 
 ## Claude Code skills
 

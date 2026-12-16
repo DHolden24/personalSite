@@ -1,6 +1,6 @@
 # Runs on the home server's Forgejo Actions runner (labels in ~/homeserver/forgejo-runner).
-# Same as .github/workflows/ci.yml except that each action is named by its full
-# GitHub URL. While .forgejo/workflows/ exists, Forgejo ignores .github/workflows/.
+# Each action is named by its full GitHub URL. While .forgejo/workflows/ exists, Forgejo
+# ignores .github/workflows/, so deploy.yml there runs only on GitHub.
 name: CI
 
 on:
