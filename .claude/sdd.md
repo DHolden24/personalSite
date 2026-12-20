@@ -34,6 +34,10 @@ npm test && npm run build
 - Blocked: none
 - Child issue: none
 
+## Triage
+- User: DHolden24
+- Bot: forgejo-bot (its issues, such as review follow-ups, are triaged like the user's)
+
 ## GitHub Actions
 - Comment triggers: no
 
